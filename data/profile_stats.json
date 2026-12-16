@@ -4,87 +4,87 @@
   "location": "Cartagena, Bol\u00edvar, Colombia",
   "bio": "Building innovative solutions at the intersection of artificial intelligence, web development, and information security.",
   "website": "jesusmartinez.tech",
-  "avatar_url": "https://avatars.githubusercontent.com/u/98895444?u=d37036fc74702ce3ef3fd18a66e10ff014edf28c&v=4",
-  "public_repos": 69,
+  "avatar_url": "https://avatars.githubusercontent.com/u/98895444?v=4",
+  "public_repos": 70,
   "total_stars": 7,
   "followers": 3,
   "total_prs": 12,
   "total_issues": 1,
-  "year_commits": 304,
+  "year_commits": 328,
   "languages": [
     {
-      "name": "TypeScript",
-      "bytes": 2465348,
-      "pct": 20.8,
-      "color": "#3178c6"
-    },
-    {
       "name": "Jupyter Notebook",
-      "bytes": 2319235,
-      "pct": 19.6,
+      "bytes": 1290000,
+      "pct": 16.5,
       "color": "#DA5B0B"
     },
     {
+      "name": "TypeScript",
+      "bytes": 1200957,
+      "pct": 15.4,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Python",
+      "bytes": 1134914,
+      "pct": 14.5,
+      "color": "#3572A5"
+    },
+    {
       "name": "Dart",
-      "bytes": 1376269,
-      "pct": 11.6,
+      "bytes": 1066269,
+      "pct": 13.7,
       "color": "#00B4AB"
     },
     {
-      "name": "Java",
-      "bytes": 752702,
-      "pct": 6.4,
-      "color": "#b07219"
-    },
-    {
       "name": "HTML",
-      "bytes": 688804,
-      "pct": 5.8,
+      "bytes": 704229,
+      "pct": 9.0,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "bytes": 687973,
-      "pct": 5.8,
+      "bytes": 403939,
+      "pct": 5.2,
       "color": "#f1e05a"
     }
   ],
   "hours": [
-    10,
-    9,
-    4,
+    12,
+    11,
     4,
     1,
-    4,
-    20,
-    17,
-    11,
+    1,
+    5,
     8,
+    11,
+    7,
+    4,
+    6,
+    4,
+    4,
+    5,
+    9,
     14,
-    21,
-    13,
-    21,
-    27,
-    38,
-    21,
-    26,
-    37,
-    26,
     18,
-    27,
-    21,
-    30
+    11,
+    11,
+    2,
+    4,
+    16,
+    12,
+    28
   ],
   "weekdays": [
-    53,
-    66,
-    65,
-    50,
-    42,
-    71,
-    81
+    38,
+    49,
+    37,
+    16,
+    28,
+    31,
+    9
   ],
-  "sampled_commits": 428,
+  "sampled_commits": 208,
   "pinned_repos": [
     {
       "name": "finazaap",
